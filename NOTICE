@@ -1,0 +1,30 @@
+QPMaOEA Third-Party Notices
+===========================
+
+This repository contains original QPMaOEA code and MATLAB routines adapted
+from or derived from PlatEMO.
+
+PlatEMO-derived files
+---------------------
+
+The following files retain the original PlatEMO notice in their source:
+
+- MatingSelection.m
+- NDSort.m
+- OperatorGAhalf.m
+- UpdateCA.m
+- UpdateDA.m
+
+The original notice says the code is copyright (c) 2023 BIMK Group, free for
+research purposes, and asks publications using the platform or its code to
+acknowledge PlatEMO and cite:
+
+Ye Tian, Ran Cheng, Xingyi Zhang, and Yaochu Jin, "PlatEMO: A MATLAB platform
+for evolutionary multi-objective optimization [educational forum]", IEEE
+Computational Intelligence Magazine, 2017, 12(4): 73-87.
+
+Because those files carry their own notice, the top-level MIT License only
+covers the original QPMaOEA portions unless a file says
+otherwise. For an unambiguously permissive distribution of the whole
+repository, replace the adapted PlatEMO files with a documented external
+dependency or obtain permission from the PlatEMO rights holders.

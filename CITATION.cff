@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the QPMaOEA paper and this repository."
+title: "QPMaOEA: Q-learning driven prediction for dynamic constrained many-objective optimization"
+authors:
+  - family-names: Rong
+    given-names: Miao
+  - family-names: Wang
+    given-names: Yunjie
+  - family-names: Peng
+    given-names: Chen
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Q-learning driven prediction approach to dynamic constrained many-objective engineering system optimization"
+  authors:
+    - family-names: Rong
+      given-names: Miao
+    - family-names: Wang
+      given-names: Yunjie
+    - family-names: Peng
+      given-names: Chen
+  journal: "Expert Systems with Applications"
+  volume: "322"
+  year: 2026
+  doi: "10.1016/j.eswa.2026.132320"
+  start: "132320"

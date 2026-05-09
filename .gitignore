@@ -1,0 +1,22 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mat
+*.mex*
+*.p
+*.slxc
+*.mlx.autosave
+
+# Experiment outputs
+results/
+*_PF.txt
+*_IGD.csv
+CTAEA_RL_Results.mat
+CTAEA_RL_PF.txt
+D*_C*_DTLZ*-*.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
