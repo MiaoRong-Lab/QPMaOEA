@@ -9,6 +9,7 @@ authors:
   - family-names: Peng
     given-names: Chen
 license: MIT
+repository-code: "https://github.com/MiaoRong-Lab/QPMaOEA"
 preferred-citation:
   type: article
   title: "A Q-learning driven prediction approach to dynamic constrained many-objective engineering system optimization"
